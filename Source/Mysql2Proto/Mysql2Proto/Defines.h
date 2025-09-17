@@ -1,0 +1,4 @@
+#pragma once
+
+#define ENABLE_WOLFMAN
+#define ENABLE_LZ4_PACK_COMPRESSION
